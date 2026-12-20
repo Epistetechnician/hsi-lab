@@ -13,7 +13,7 @@ mlx = [
 ]
 torch = [
     "torch>=2.4",
-    "transformers>=4.46,<5",
+    "transformers>=5.10.1,<6",
     "safetensors>=0.4",
     "accelerate>=1.0",
 ]
